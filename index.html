@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloodConnect | Blood Donation Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#home" class="logo">🩸 BloodConnect</a>
+  <input type="checkbox" id="menu-toggle" aria-label="Open menu">
+  <label for="menu-toggle" class="menu-icon">☰</label>
+  <nav class="nav-links">
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#groups">Blood Groups</a>
+    <a href="#process">Donation Process</a><a href="#register">Donor Registration</a><a href="#contact">Contact Us</a>
+    <a href="#register" class="btn">Donate Blood</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <h1>A Single Donation Can Save Three Lives.</h1>
+    <p>Be someone’s reason to live. Join our blood donation community and make a difference.</p>
+    <a href="#register" class="btn">Become a Donor</a>
+    <a href="#about" class="btn btn-outline">Learn More</a>
+  </div>
+  <svg viewBox="0 0 300 300" role="img" aria-label="Blood drop with a heart">
+    <circle cx="150" cy="150" r="145" fill="#fbeaea"/>
+    <path d="M150 35C150 35 70 135 70 185a80 80 0 0 0 160 0C230 135 150 35 150 35Z" fill="#8b0d1a"/>
+    <path d="M150 225c-60-38-45-80-18-80 10 0 16 7 18 13 2-6 8-13 18-13 27 0 42 42-18 80Z" fill="#fff"/>
+  </svg>
+  <div class="stats">
+    <div><b>Up to 3</b>lives helped when one donation is split into components</div>
+    <div><b>8–10 min</b>to collect a unit of whole blood</div>
+    <div><b>18–65</b>usual donor age range in India</div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About BloodConnect</h2>
+  <div class="split">
+    <div>
+      <p>BloodConnect is an information portal that helps people understand blood donation and find the right resources.</p>
+      <h3>Our Mission</h3><p>To give clear, reliable information that helps more people donate safely.</p>
+      <h3>Our Vision</h3><p>A community where no patient struggles because people did not know how to help.</p>
+      <h3>Why Donation Matters</h3><p>Blood cannot be manufactured in a factory. Hospitals depend on voluntary donors, and stored blood has a limited shelf life, so supply must be refilled regularly.</p>
+    </div>
+    <div class="photos">
+      <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=800&q=75" alt="Person donating blood">
+      <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=75" alt="Blood samples in a laboratory">
+    </div>
+  </div>
+</section>
+
+<section id="groups" class="section tinted">
+  <h2>Blood Groups</h2>
+  <p class="intro">Compatibility shown is for red cell transfusion. Hospitals always test and cross-match before any transfusion.</p>
+  <div class="grid">
+    <article class="card"><span class="group">A+</span><p>A common group with A and Rh antigens.</p><p><b>Gives to:</b> A+, AB+<br><b>Receives:</b> A+, A−, O+, O−</p></article>
+    <article class="card"><span class="group">A−</span><p>Useful for both Rh-positive and Rh-negative A patients.</p><p><b>Gives to:</b> A−, A+, AB−, AB+<br><b>Receives:</b> A−, O−</p></article>
+    <article class="card"><span class="group">B+</span><p>Very common in India.</p><p><b>Gives to:</b> B+, AB+<br><b>Receives:</b> B+, B−, O+, O−</p></article>
+    <article class="card"><span class="group">B−</span><p>A less common Rh-negative group.</p><p><b>Gives to:</b> B−, B+, AB−, AB+<br><b>Receives:</b> B−, O−</p></article>
+    <article class="card"><span class="group">AB+</span><p>Known as the universal red cell recipient.</p><p><b>Gives to:</b> AB+<br><b>Receives:</b> All groups</p></article>
+    <article class="card"><span class="group">AB−</span><p>One of the rarest groups.</p><p><b>Gives to:</b> AB−, AB+<br><b>Receives:</b> AB−, A−, B−, O−</p></article>
+    <article class="card"><span class="group">O+</span><p>A very common group, often in demand.</p><p><b>Gives to:</b> O+, A+, B+, AB+<br><b>Receives:</b> O+, O−</p></article>
+    <article class="card"><span class="group">O−</span><p>Universal red cell donor, vital in emergencies.</p><p><b>Gives to:</b> All groups<br><b>Receives:</b> O−</p></article>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why Donate Blood?</h2>
+  <div class="grid">
+    <article class="card"><span class="icon">❤️</span><h3>Save Lives</h3><p>Red cells, platelets and plasma can each help a different patient.</p></article>
+    <article class="card"><span class="icon">🚑</span><h3>Support Emergency Patients</h3><p>Ready stock lets hospitals act without delay.</p></article>
+    <article class="card"><span class="icon">🩹</span><h3>Help Accident Victims</h3><p>Severe injuries can need many units of blood.</p></article>
+    <article class="card"><span class="icon">🏥</span><h3>Support Medical Treatments</h3><p>Surgery, cancer care and thalassaemia treatment rely on donors.</p></article>
+  </div>
+</section>
+
+<section id="process" class="section tinted">
+  <h2>Donation Process</h2>
+  <ol class="grid steps">
+    <li class="card"><span class="icon">📝</span><h3>1. Donor Registration</h3><p>Fill in your details and health questionnaire and give consent.</p></li>
+    <li class="card"><span class="icon">🩺</span><h3>2. Basic Health Screening</h3><p>Staff check haemoglobin, blood pressure, pulse, temperature and weight.</p></li>
+    <li class="card"><span class="icon">🩸</span><h3>3. Blood Donation</h3><p>Usually 350 or 450 mL is collected using sterile, single-use equipment.</p></li>
+    <li class="card"><span class="icon">🧃</span><h3>4. Recovery and Refreshments</h3><p>Rest, have a snack and a drink, and avoid heavy exercise that day.</p></li>
+  </ol>
+</section>
+
+<section id="register" class="section">
+  <h2>Donor Registration</h2>
+  <p class="notice"><b>Demonstration only:</b> this form does not submit, save or send any details. Please do not enter real personal information.</p>
+  <form class="form">
+    <label>Full Name<input type="text" placeholder="Sample name"></label>
+    <label>Age<input type="number" min="18" max="65" placeholder="18–65"></label>
+    <label>Gender<select><option>Select</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select></label>
+    <label>Blood Group<select><option>Select</option><option>A+</option><option>A−</option><option>B+</option><option>B−</option><option>AB+</option><option>AB−</option><option>O+</option><option>O−</option><option>I don’t know</option></select></label>
+    <label>Phone Number<input type="tel" placeholder="10-digit number"></label>
+    <label>Email Address<input type="email" placeholder="you@example.com"></label>
+    <label>City<input type="text" placeholder="Your city"></label>
+    <label>Last Donation Date<input type="date"></label>
+    <button type="button" class="btn">Submit Registration</button>
+  </form>
+  <p>To register as a real donor or find a blood centre, use the Government of India’s <a class="link" href="https://www.eraktkosh.in" target="_blank" rel="noopener">e-RaktKosh portal</a>.</p>
+</section>
+
+<section class="section tinted">
+  <h2>Donation Awareness</h2>
+  <div class="grid wide">
+    <article class="card"><h3>Basic Eligibility</h3><ul><li>Age 18–65</li><li>Weight at least 45 kg</li><li>Haemoglobin at least 12.5 g/dL</li><li>Feeling well on the day</li><li>Gap since whole blood donation: 90 days (men), 120 days (women)</li></ul><p>The blood centre’s medical officer makes the final decision.</p></article>
+    <article class="card"><h3>Preparation Tips</h3><ul><li>Sleep well the night before</li><li>Eat a light meal; don’t donate on an empty stomach</li><li>Drink enough water</li><li>Avoid alcohol beforehand</li><li>Tell staff about illnesses and medicines</li></ul></article>
+    <article class="card"><h3>Myths and Facts</h3><p><b>Myth:</b> Donating makes you permanently weak.<br><b>Fact:</b> The body replaces what was given.</p><p><b>Myth:</b> You can catch HIV by donating.<br><b>Fact:</b> A new sterile needle is used for each donor.</p><p><b>Myth:</b> Vegetarians cannot donate.<br><b>Fact:</b> They can, if they meet the criteria.</p></article>
+  </div>
+  <h3>Frequently Asked Questions</h3>
+  <details><summary>Does donating blood hurt?</summary><p>You will feel a brief needle prick.</p></details>
+  <details><summary>Can I donate if I take medicines?</summary><p>It depends on the medicine and the condition. Tell the medical officer, and don’t stop any medicine just to donate.</p></details>
+  <details><summary>Can I donate after a tattoo?</summary><p>You need to wait first. Ask the blood centre how long.</p></details>
+</section>
+
+<section class="section">
+  <h2>Success Stories</h2>
+  <p class="intro">Illustrative stories written for this demonstration.</p>
+  <div class="grid wide">
+    <blockquote class="card"><p>“I was nervous the first time. It was over quickly, and now I donate regularly.”</p><b>Divya, first-time donor</b></blockquote>
+    <blockquote class="card"><p>“Our college camp showed me how easy it is to help a stranger.”</p><b>Rahul, student volunteer</b></blockquote>
+    <blockquote class="card"><p>“Donors we never met supported my mother through her surgery.”</p><b>Sana, patient’s daughter</b></blockquote>
+  </div>
+</section>
+
+<section id="contact" class="section tinted">
+  <h2>Contact Us</h2>
+  <div class="split">
+    <address class="card">
+      <p><b>Email:</b> info@bloodconnect.example</p>
+      <p><b>Phone:</b> Not available (demo project)</p>
+      <p><b>Address:</b> College project, Coimbatore, Tamil Nadu</p>
+      <p>BloodConnect is not an emergency service. In an emergency, contact a hospital directly.</p>
+    </address>
+    <form class="form">
+      <label>Name<input type="text"></label>
+      <label>Email<input type="email"></label>
+      <label class="full">Enquiry<textarea rows="4"></textarea></label>
+      <button type="button" class="btn">Send Enquiry (Demo)</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="grid">
+    <div><a href="#home" class="logo">🩸 BloodConnect</a><p>Blood donation information and resources in one place.</p></div>
+    <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#process">Donation Process</a><a href="#register">Donor Registration</a></div>
+    <div><h4>Blood Groups</h4><a href="#groups">A+ and A−</a><a href="#groups">B+ and B−</a><a href="#groups">AB+ and AB−</a><a href="#groups">O+ and O−</a></div>
+    <div><h4>Contact</h4><p>info@bloodconnect.example</p><a href="https://instagram.com">Instagram</a><a href="https://facebook.com">Facebook</a><a href="https://x.com">X</a></div>
+  </div>
+  <p class="copy">© 2026 BloodConnect. College demonstration project.</p>
+</footer>
+</body>
+</html>
